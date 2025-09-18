@@ -1,0 +1,56 @@
+{
+  "workouts": [
+    {
+      "id": "279b",
+      "date": "9/18/2025",
+      "exercises": [
+        {
+          "name": "bench",
+          "sets": [
+            {
+              "reps": "12",
+              "rir": "2",
+              "weight": "40"
+            }
+          ]
+        },
+        {
+          "name": "Tricep pushdown",
+          "sets": [
+            {
+              "reps": "20",
+              "rir": "2",
+              "weight": "30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "269b",
+      "date": "9/17/2025",
+      "exercises": [
+        {
+          "name": "bicep curl",
+          "sets": [
+            {
+              "reps": "12",
+              "rir": "2",
+              "weight": "20"
+            }
+          ]
+        },
+        {
+          "name": "Tricep pushdown",
+          "sets": [
+            {
+              "reps": "20",
+              "rir": "2",
+              "weight": "30"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
